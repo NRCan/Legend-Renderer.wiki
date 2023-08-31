@@ -1,9 +1,9 @@
-# Welcome to the Legend-Renderer wiki
+# Welcome to the Legend Renderer wiki
 ([Français](#Bienvenue-sur-le-wiki-du-legend-renderer))
 
 ## Documentation
 
-* [Legend Renderer manual](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC%20Legend%20Renderer%20User%20Guide.docx)
+* [Legend Renderer manual](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC%20Legend%20Renderer%20User%20Guide.pdf)
 * [Legend Renderer poster](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/Automatic_Legend_Renderer_for_Canadian_Geoscience_Maps.pdf)
 * [Filled in template file, ready to test](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC_Legend_Renderer_Example.xlsx)
 * [Empty table shell to start working](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/LegendRenderer_v1_2.gdb.zip)
@@ -20,7 +20,7 @@ Note: this link is an 'unlisted' video, meaning you can share the link with othe
 
 ## Documentation
 
-* [Manuel de l'usager (en anglais seulement)](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC%20Legend%20Renderer%20User%20Guide.docx)
+* [Manuel de l'usager (en anglais seulement)](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC%20Legend%20Renderer%20User%20Guide.pdf)
 * [Poster](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/Automatic_Legend_Renderer_for_Canadian_Geoscience_Maps.pdf)
 * [Gabarit pré-remplis pour tester l'outil](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC_Legend_Renderer_Example.xlsx)
 * [Table vide pour débuter une nouvelle légende](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/LegendRenderer_v1_2.gdb.zip)
