@@ -10,7 +10,7 @@
 
 ## Instructional Videos
 
-[This video](https://youtu.be/bpSkPNBQ3gg) covers the basic installation and use of the Legend Renderer (https://youtu.be/bpSkPNBQ3gg)
+[This video](https://youtu.be/bpSkPNBQ3gg) covers the basic installation and use of the Legend Renderer.
 Note: this link is an 'unlisted' video, meaning you can share the link with others, but it is not searchable on YouTube.
 
 -----------------------
@@ -27,5 +27,5 @@ Note: this link is an 'unlisted' video, meaning you can share the link with othe
 
 ## Vidéos éducatives
 
-[Cette vidéo](https://youtu.be/bpSkPNBQ3gg) couvre l'installation de base ainsi qu'un example d'utilisation du Legend Renderer (https://youtu.be/bpSkPNBQ3gg)
+[Cette vidéo](https://youtu.be/bpSkPNBQ3gg) couvre l'installation de base ainsi qu'un example d'utilisation du Legend Renderer.
 Veuillez noter: ce lien n'est pas disponible à la recherche dans Youtube, mais il reste partageable.
