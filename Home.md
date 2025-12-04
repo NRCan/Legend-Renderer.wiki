@@ -5,8 +5,8 @@
 
 * [Legend Renderer manual](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC%20Legend%20Renderer%20User%20Guide.pdf)
 * [Legend Renderer poster](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/Automatic_Legend_Renderer_for_Canadian_Geoscience_Maps.pdf)
-* [Filled in template file, ready to test](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC_Legend_Renderer_Example.xlsx)
-* [Empty table shell to start working](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/LegendRenderer_v1_2.gdb.zip)
+* [Excel template](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC_Legend_Renderer_Example.xlsx)
+* [File Geodatabase table template](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/LegendRenderer_v1_2.gdb.zip)
 
 ## Instructional Videos
 
@@ -26,8 +26,8 @@ Legend renderer tools was build to work with the Canadian cartographic symbol st
 
 * [Manuel de l'usager (en anglais seulement)](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC%20Legend%20Renderer%20User%20Guide.pdf)
 * [Poster](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/Automatic_Legend_Renderer_for_Canadian_Geoscience_Maps.pdf)
-* [Gabarit pré-remplis pour tester l'outil](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC_Legend_Renderer_Example.xlsx)
-* [Table vide pour débuter une nouvelle légende](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/LegendRenderer_v1_2.gdb.zip)
+* [Gabarit Excel](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC_Legend_Renderer_Example.xlsx)
+* [Gabarit File Geodatabase](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/LegendRenderer_v1_2.gdb.zip)
 
 ## Vidéos éducatives
 
