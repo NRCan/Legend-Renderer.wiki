@@ -3,8 +3,8 @@
 
 ## Documentation
 
-* [Legend Renderer Manual](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC%20Legend%20Renderer%20User%20Guide.pdf)
-* [Template Database and Shell](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC_Legend_Renderer_Table_Shell.geodatabase)
+* [Legend Renderer Manual](https://github.com/NRCan/Legend-Renderer/blob/main/GSCLegendRendererPro/Documentation/GSC%20Legend%20Renderer%20User%20Guide.pdf)
+* [Template Database and Shell](https://github.com/NRCan/Legend-Renderer/blob/main/GSCLegendRendererPro/Documentation/GSC_Legend_Renderer_Table_Shell.geodatabase)
 
 ## Instructional Videos
 
@@ -22,8 +22,8 @@ Legend renderer tools was build to work with the Canadian cartographic symbol st
 
 ## Documentation
 
-* [Manuel de l'usager (en anglais seulement)](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC%20Legend%20Renderer%20User%20Guide.pdf)
-* [Gabarit de base de données et coquille de départ](https://github.com/NRCan/Legend-Renderer/blob/main/Documentation/GSC_Legend_Renderer_Table_Shell.geodatabase)
+* [Manuel de l'usager (en anglais seulement)](https://github.com/NRCan/Legend-Renderer/blob/main/GSCLegendRendererPro/Documentation/GSC%20Legend%20Renderer%20User%20Guide.pdf)
+* [Gabarit de base de données et coquille de départ](https://github.com/NRCan/Legend-Renderer/blob/main/GSCLegendRendererPro/Documentation/GSC_Legend_Renderer_Table_Shell.geodatabase)
 
 ## Vidéos éducatives
 
